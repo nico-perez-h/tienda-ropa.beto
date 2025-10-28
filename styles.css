@@ -1,0 +1,195 @@
+/* Reset básico para todos los elementos */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background-color: white;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 8vh; 
+    background-color: white;
+    padding-left: 40px;
+    padding-right: 28px;
+    font-size: 20px;
+}
+
+nav {
+    display: flex;
+    gap: 80px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: lighter;
+}
+a:hover {
+    color: rgb(250, 119, 119);
+}
+
+.cont-header-svg {
+    display: flex;
+    gap: 25px;
+}
+svg {
+    stroke: black;
+    cursor: pointer;
+}
+svg:hover {
+    stroke: rgb(250, 119, 119);
+}
+
+.img-prin {
+    width: 100%;
+    height: 100vh;
+}
+
+.img-prin:hover {
+    transform: scale(1.03);
+    transition: all 0.5s;
+}
+
+
+
+.cont-section-catalogo {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.img-grid {
+    width: 100%;
+    height: 85vh;
+}
+.img-grid:hover {
+    cursor: pointer;
+    transform: scale(1.03);
+    transition: all 0.5s;
+}
+.item-catalogo {
+    position: relative;
+    margin-top: -4px;
+    margin-bottom: -4px;
+}
+
+.texto-imagen {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  font-size: 2rem;
+}
+
+
+.info-shop {
+  display: grid;
+  grid-template-columns: repeat(4, auto); /* cada columna se ajusta al contenido */
+  justify-content: center; /* centra el conjunto en el eje horizontal */
+  align-items: center;
+  gap: 80px; /* separa un poco entre los bloques */
+  text-align: center;
+  padding: 20px 0;
+}
+
+.info-div-shop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+
+h6 {
+    font-size:20px;
+    margin-top: 10px;
+    margin-bottom: 8px;
+}
+p {
+    text-align: center;
+    font-size: 18px;
+}
+
+
+.footer-info {
+  background-color: #f4f2ef;
+  padding: 60px 8%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(200px, 1fr));
+  gap: 60px;
+  color: #222;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  justify-items: start; /* 👈 fuerza que todo el contenido comience a la izquierda */
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* 👈 asegura que todo se pegue a la izquierda */
+  text-align: left !important; /* 👈 pisa cualquier otro text-align heredado */
+}
+
+.footer-column h3 {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #111;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  text-align: left;
+}
+
+.footer-column p {
+  font-size: 14px;
+  color: #333;
+  margin: 6px 0;
+  text-align: left !important;
+  width: 100%;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.footer-column p:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+.redes {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* 👈 alinea ícono + texto a la izquierda */
+  gap: 8px;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.redes svg {
+  stroke: #222;
+  transition: stroke 0.2s ease;
+}
+
+.redes:hover svg {
+  stroke: #000;
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .footer-info {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-info {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
