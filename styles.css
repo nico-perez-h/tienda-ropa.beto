@@ -51,14 +51,8 @@ svg:hover {
 .img-prin {
     width: 100%;
     height: 100vh;
+    object-fit: cover;
 }
-
-.img-prin:hover {
-    transform: scale(1.03);
-    transition: all 0.5s;
-}
-
-
 
 .cont-section-catalogo {
     display: grid;
@@ -68,11 +62,6 @@ svg:hover {
 .img-grid {
     width: 100%;
     height: 85vh;
-}
-.img-grid:hover {
-    cursor: pointer;
-    transform: scale(1.03);
-    transition: all 0.5s;
 }
 .item-catalogo {
     position: relative;
@@ -86,7 +75,11 @@ svg:hover {
   left: 20px;
   color: white;
   font-size: 2rem;
+  background: rgba(0,0,0,0.4);
+  padding: 5px 10px;
+  border-radius: 5px;
 }
+
 
 
 .info-shop {

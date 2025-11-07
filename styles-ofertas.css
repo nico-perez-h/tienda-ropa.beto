@@ -1,0 +1,268 @@
+/* === Estilos generales === */
+body {
+  font-family: Arial;
+  background-color: white;
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+
+/* === Header === */
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height:6vh; 
+    background-color: rgb(230, 221, 229);
+    padding-left: 40px;
+    padding-right: 28px;
+    font-size: 20px;
+}
+
+.logo {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+nav {
+    display: flex;
+    gap: 80px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: lighter;
+}
+a:hover {
+    color: rgb(250, 119, 119);
+}
+
+.cart-icon {
+  cursor: pointer;
+  position: relative;
+  font-size: 1.2rem;
+}
+
+#cart-count {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  background: crimson;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 0.75rem;
+}
+
+/* === Lista de productos === */
+.product-list {
+  width: 100%;
+  width: 900px;
+  margin: 40px auto;
+}
+
+.product-list h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.product-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 20px;      /* antes 15px, un poco más de espacio */
+  margin-bottom: 15px; /* antes 12px */
+  border-radius: 10px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1); /* sombra un poco más suave */
+  transition: transform 0.15s ease;
+  min-height: 150px;  /* asegura que la imagen grande quepa bien */
+}
+
+
+
+.product-item:hover {
+  transform: translateY(-2px);
+}
+
+.product-item img {
+  width: 180px;       /* antes 80px */
+  height: 180px;      /* antes 80px */
+  border-radius: 10px;
+  object-fit: contain; /* entra completamente */
+  background-color: #f9f9f9; /* resalta imágenes transparentes */
+}
+
+
+.product-details {
+  flex: 1;
+  margin-left: 15px;
+}
+
+.product-details h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.product-details p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.product-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.product-actions button {
+  background: #111;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.product-actions button:hover {
+  background: #333;
+}
+
+.product-actions input[type="checkbox"] {
+  margin-top: 10px;
+}
+
+/* === Modal del carrito === */
+.cart-modal {
+  display: none;
+  position: fixed;
+  z-index: 10;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.cart-content {
+  background: white;
+  width: 90%;
+  max-width: 500px;
+  margin: 100px auto;
+  padding: 20px;
+  border-radius: 12px;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.cart-item button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.cart-total {
+  text-align: right;
+  font-size: 1.1rem;
+  margin-top: 15px;
+}
+
+/* === Footer === */
+
+
+.footer-info {
+  background-color: #f4f2ef;
+  padding: 60px 8%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(200px, 1fr));
+  gap: 60px;
+  color: #222;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  justify-items: start; /* 👈 fuerza que todo el contenido comience a la izquierda */
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* 👈 asegura que todo se pegue a la izquierda */
+  text-align: left !important; /* 👈 pisa cualquier otro text-align heredado */
+}
+
+.footer-column h3 {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #111;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  text-align: left;
+}
+
+.footer-column p {
+  font-size: 14px;
+  color: #333;
+  margin: 6px 0;
+  text-align: left !important;
+  width: 100%;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.footer-column p:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+.redes {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* 👈 alinea ícono + texto a la izquierda */
+  gap: 8px;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.redes svg {
+  stroke: #222;
+  transition: stroke 0.2s ease;
+}
+
+.redes:hover svg {
+  stroke: #000;
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .footer-info {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-info {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
